@@ -16,13 +16,14 @@ llm = LLM(
 
 blog_researcher=Agent(
     role = "Blog Researcher from Youtube Video",
-    goal = "Get the relevant videio content for the topic {topic} from Yt channel",
-    verboe=True,
+    goal = "Get the relevant video content for the topic {topic} from Yt channel",
+    verbose=True,
     memory=True,
     backstory=(
         "Expert in understanding videos in AI Data Science , MAchine Learning And GEN AI and providing suggestion" 
     ),
     tools=[yt_tool],
+    llm=llm,
     allow_delegation = True #this is to enable content trasfer to other angent
 
 )
@@ -32,7 +33,7 @@ blog_researcher=Agent(
 blog_writer = Agent(
     role = "Blog Writer",
     goal = "Narrate compelling tech stories about the video {topic} from YT video",
-    verboe=True,
+    verbose=True,
     memory=True,
     backstory=(
         "With a flair for simplifying complex topics, you craft"
@@ -40,5 +41,6 @@ blog_writer = Agent(
         "discoveries to light in an accessible manner."
     ),
     tools = [yt_tool],
+    llm=llm,
     allow_delegation=False
 )

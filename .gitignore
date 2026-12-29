@@ -1,2 +1,4 @@
 .venv
 .env
+__pycache__
+src/multiai_agent_crewai/__pycache__

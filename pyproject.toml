@@ -1,0 +1,27 @@
+[project]
+name = "multiai-agent-crewai"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "pragnesh", email = "Pragneshrathod999@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = []
+
+[project.scripts]
+multiai-agent-crewai = "multiai_agent_crewai:main"
+
+[build-system]
+requires = ["uv_build>=0.12.3,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "crewai>=1.15.56",
+    "crewai-tools>=1.15.56",
+    "langchain-huggingface>=1.3.0",
+    "load-dotenv>=0.1.0",
+    "scrapetube>=2.6.0",
+    "youtube-transcript-api>=1.2.6",
+]
